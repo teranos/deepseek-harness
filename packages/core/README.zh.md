@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/core
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/core/README.md) | 中文
 
 ## 概述
 
