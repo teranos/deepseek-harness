@@ -4,7 +4,7 @@ description: "Electron updater 适配层的平台版本记录与本地验证。"
 
 # Electron updater 兼容性
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/apps/desktop/tests/updates/electron-updater/README.md) | 中文
 
 `src/updates/electron-updater/` 中的适配层负责库的渠道策略、缓存撤销和 Electron HTTP 处理。本验证直接调用该适配层；协调器、配置和 UI 回归由常规测试负责。
 
