@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-subagent-codex
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subagent/subagent-codex/README.md) | 中文
 
 ## 概述
 
