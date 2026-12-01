@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-config-editor
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/boot/config-editor/README.md) | 中文
 
 ## 概述
 
