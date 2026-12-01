@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-client-ui-slots
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-slots/README.md) | 中文
 
 ## 概述
 
