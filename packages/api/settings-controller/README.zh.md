@@ -4,7 +4,7 @@ kind: "package-reference"
 ---
 # Settings Controller
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/api/settings-controller/README.md) | 中文
 
 ## 概述
 

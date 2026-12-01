@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-session-titles-bundle
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/session-titles-bundle/README.md) | 中文
 
 ## 概述
 

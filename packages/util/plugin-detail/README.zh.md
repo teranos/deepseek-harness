@@ -5,7 +5,7 @@ kind: "package-library"
 
 # dsh-plugin-detail
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/plugin-detail/README.md) | 中文
 
 ## 概述
 

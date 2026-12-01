@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-plugin-package-inventory-deepseek
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/llm/plugin-package-inventory-deepseek/README.md) | 中文
 
 ## 概述
 

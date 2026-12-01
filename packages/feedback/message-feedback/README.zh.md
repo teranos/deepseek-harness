@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-message-feedback
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/feedback/message-feedback/README.md) | 中文
 
 ## 概述
 

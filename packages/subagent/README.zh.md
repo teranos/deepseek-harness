@@ -5,7 +5,7 @@ kind: "package-group"
 
 # subagent/：subagent 能力家族
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subagent/README.md) | 中文
 
 ## 概述
 

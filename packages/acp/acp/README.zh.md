@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-acp
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/acp/acp/README.md) | 中文
 
 ## 概述
 

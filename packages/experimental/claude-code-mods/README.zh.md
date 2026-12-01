@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-claude-code-mods
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/claude-code-mods/README.md) | 中文
 
 ## 概述
 

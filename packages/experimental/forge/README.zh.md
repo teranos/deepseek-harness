@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-forge
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/forge/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-library"
 
 # dsh-fs-patch
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/fs/fs-patch/README.md) | 中文
 
 ## 概述
 

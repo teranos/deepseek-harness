@@ -5,7 +5,7 @@ kind: "package-library"
 
 # dsh-util-workspace-path
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/workspace-path/README.md) | 中文
 
 ## 概述
 

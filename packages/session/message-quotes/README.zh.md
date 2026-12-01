@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-message-quotes
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/session/message-quotes/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-group"
 
 # bundle/：profile 插件组合包
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/bundle/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-translator
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/translator/README.md) | 中文
 
 ## 概述
 

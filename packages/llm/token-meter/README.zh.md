@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-token-meter
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/llm/token-meter/README.md) | 中文
 
 ## 概述
 

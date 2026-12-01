@@ -4,7 +4,7 @@ kind: "package-reference"
 ---
 # @deepseek-ai/dsh-client-resources
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/resources/README.md) | 中文
 
 ## 概述
 

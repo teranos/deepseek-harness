@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-skill-office
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/skill/skill-office/README.md) | 中文
 
 ## 概述
 

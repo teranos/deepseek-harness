@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-agent-instructions
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/context/agent-instructions/README.md) | 中文
 
 ## 概述
 

@@ -4,7 +4,7 @@ description: "Windows 签名并发实测结果与更换 runner 后的复测方�
 
 # Windows 签名并发验收
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/apps/desktop/tests/signing-concurrency/README.md) | 中文
 
 ## 摘要
 

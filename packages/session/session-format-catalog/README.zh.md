@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-session-format-catalog
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/session/session-format-catalog/README.md) | 中文
 
 ## 概述
 

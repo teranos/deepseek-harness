@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-llm-pi-ai
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/llm/llm-pi-ai/README.md) | 中文
 
 ## 概述
 

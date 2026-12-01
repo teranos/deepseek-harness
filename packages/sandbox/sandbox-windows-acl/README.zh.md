@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-sandbox-windows-acl
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/sandbox/sandbox-windows-acl/README.md) | 中文
 
 ## 概述
 

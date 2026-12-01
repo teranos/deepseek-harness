@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-web-deepseek-api
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/web/web-deepseek-api/README.md) | 中文
 
 ## 概述
 

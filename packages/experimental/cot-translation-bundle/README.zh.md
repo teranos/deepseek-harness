@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-cot-translation-bundle
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/cot-translation-bundle/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-session-telemetry
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/session/session-telemetry/README.md) | 中文
 
 ## 概述
 

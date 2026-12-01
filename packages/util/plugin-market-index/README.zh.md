@@ -5,7 +5,7 @@ kind: "package-library"
 
 # dsh-plugin-market-index
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/plugin-market-index/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-skill-filesystem
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/skill/skill-filesystem/README.md) | 中文
 
 ## 概述
 

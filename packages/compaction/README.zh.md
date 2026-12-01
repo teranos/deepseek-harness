@@ -5,7 +5,7 @@ kind: "package-group"
 
 # compaction/ — 压缩能力家族
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/compaction/README.md) | 中文
 
 ## 概述
 

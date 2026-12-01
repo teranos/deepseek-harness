@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-webhook-github
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/webhook-github/README.md) | 中文
 
 ## 概述
 

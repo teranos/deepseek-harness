@@ -5,7 +5,7 @@ kind: "package-group"
 
 # team/ — 共享任务协调
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/team/README.md) | 中文
 
 ## 概要
 

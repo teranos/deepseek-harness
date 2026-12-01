@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-otel
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/telemetry/otel/README.md) | 中文
 
 ## 概述
 

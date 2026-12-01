@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-skill-badge
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/skill-badge/README.md) | 中文
 
 ## 概述
 

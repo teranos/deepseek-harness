@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-pwsh-local
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/shell/pwsh-local/README.md) | 中文
 
 ## 概述
 

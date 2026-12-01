@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-ptc-runtime-python
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/ptc-runtime-python/README.md) | 中文
 
 ## 概述
 

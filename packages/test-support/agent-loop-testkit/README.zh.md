@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-agent-loop-testkit
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/test-support/agent-loop-testkit/README.md) | 中文
 
 ## 概述
 

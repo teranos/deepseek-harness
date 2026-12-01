@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-experimental-liveshare-protocol
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/liveshare-protocol/README.md) | 中文
 
 ## 概述
 

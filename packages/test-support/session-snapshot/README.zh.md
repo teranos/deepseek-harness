@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-session-snapshot
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/test-support/session-snapshot/README.md) | 中文
 
 ## 概述
 

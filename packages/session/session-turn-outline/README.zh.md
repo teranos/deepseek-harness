@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-session-turn-outline
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/session/session-turn-outline/README.md) | 中文
 
 ## 概述
 

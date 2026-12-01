@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-official-bundles
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/official-bundles/README.md) | 中文
 
 ## 概述
 

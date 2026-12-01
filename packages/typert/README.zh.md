@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/typert
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/typert/README.md) | 中文
 
 ## 概述
 

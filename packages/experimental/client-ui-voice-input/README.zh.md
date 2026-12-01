@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-client-ui-voice-input
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/client-ui-voice-input/README.md) | 中文
 
 ## 概述
 

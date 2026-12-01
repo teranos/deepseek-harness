@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-time-context
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/context/time-context/README.md) | 中文
 
 ## 概述
 

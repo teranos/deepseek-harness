@@ -5,7 +5,7 @@ kind: "package-group"
 
 # schedule/ — Host 拥有的计划任务
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/schedule/README.md) | 中文
 
 ## 概述
 

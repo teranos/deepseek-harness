@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-spill-local
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/spill/spill-local/README.md) | 中文
 
 ## 概述
 

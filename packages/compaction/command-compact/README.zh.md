@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-command-compact
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/compaction/command-compact/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-remote-mock
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/test-support/remote-mock/README.md) | 中文
 
 ## 概述
 

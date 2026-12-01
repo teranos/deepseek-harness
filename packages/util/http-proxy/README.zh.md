@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-http-proxy
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/http-proxy/README.md) | 中文
 
 ## 概述
 

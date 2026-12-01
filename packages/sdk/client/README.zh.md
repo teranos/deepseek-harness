@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-sdk-client
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/sdk/client/README.md) | 中文
 
 ## 概述
 

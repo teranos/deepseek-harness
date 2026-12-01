@@ -5,7 +5,7 @@ kind: "package-group"
 
 # session/ — 持久会话数据平面
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/session/README.md) | 中文
 
 ## 概述
 

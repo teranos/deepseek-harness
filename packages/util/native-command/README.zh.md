@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-native-command
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/native-command/README.md) | 中文
 
 ## 概述
 

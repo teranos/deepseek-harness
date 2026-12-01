@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-llm-mock-server
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/test-support/llm-mock-server/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-sidebar-terminal
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-sidebar-terminal/README.md) | 中文
 
 ## 概述
 

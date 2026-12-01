@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-commands
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/interaction/commands/README.md) | 中文
 
 ## 概述
 

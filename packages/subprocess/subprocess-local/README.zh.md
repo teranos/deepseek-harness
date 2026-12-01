@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-subprocess-local
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subprocess/subprocess-local/README.md) | 中文
 
 ## 概述
 

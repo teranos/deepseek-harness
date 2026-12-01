@@ -5,7 +5,7 @@ kind: "package-library"
 
 # dsh-util-time
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/time/README.md) | 中文
 
 ## 概述
 

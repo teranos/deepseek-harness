@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-host-frontend-static
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/host/frontend-static/README.md) | 中文
 
 ## 概述
 

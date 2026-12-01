@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-ptc-runtime-node
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/ptc-runtime/ptc-runtime-node/README.md) | 中文
 
 ## 概述
 

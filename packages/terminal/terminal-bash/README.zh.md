@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-terminal-bash
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/terminal/terminal-bash/README.md) | 中文
 
 ## 概述
 
