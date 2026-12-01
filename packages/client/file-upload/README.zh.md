@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-file-upload
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/file-upload/README.md) | 中文
 
 ## 概述
 
