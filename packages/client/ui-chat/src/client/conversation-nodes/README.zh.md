@@ -3,7 +3,7 @@ description: "Chat 过程分组与活动摘要的明细业务规则。"
 ---
 # Chat 节点业务规则
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-chat/src/client/conversation-nodes/README.md) | 中文
 
 ## 概述
 
