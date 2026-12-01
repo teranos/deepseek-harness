@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-compaction-tool-result-pruner
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/compaction/compaction-tool-result-pruner/README.md) | 中文
 
 ## 概述
 
