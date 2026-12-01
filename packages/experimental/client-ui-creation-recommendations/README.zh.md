@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-creation-recommendations
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/client-ui-creation-recommendations/README.md) | 中文
 
 ## 概述
 
