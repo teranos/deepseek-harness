@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-badge-skill-bundle
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/badge-skill-bundle/README.md) | 中文
 
 ## 概述
 
