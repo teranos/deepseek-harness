@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-hook-protocol
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/hook-protocol/README.md) | 中文
 
 ## 概述
 
