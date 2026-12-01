@@ -5,7 +5,7 @@ kind: package-reference
 
 # @deepseek-ai/dsh-client-ui-file-drag
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-file-drag/README.md) | 中文
 
 ## 概述
 
