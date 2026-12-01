@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-agent-default-model
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/core/agent-default-model/README.md) | 中文
 
 ## 概述
 
