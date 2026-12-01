@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-pwsh-sandbox
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/shell/pwsh-sandbox/README.md) | 中文
 
 ## 概述
 
