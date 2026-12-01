@@ -5,7 +5,7 @@ kind: "package-group"
 
 # util/：共享工具
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/README.md) | 中文
 
 ## 概述
 
