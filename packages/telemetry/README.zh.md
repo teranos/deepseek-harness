@@ -5,7 +5,7 @@ kind: "package-group"
 
 # telemetry/ — 共享上报
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/telemetry/README.md) | 中文
 
 ## 概述
 
