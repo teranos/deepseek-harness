@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-util-values
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/values/README.md) | 中文
 
 ## 概述
 
