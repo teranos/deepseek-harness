@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-cordis
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/extensions/ui-cordis/README.md) | 中文
 
 ## 概述
 
