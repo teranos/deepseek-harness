@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/todo
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/todo/README.md) | 中文
 
 ## 概述
 
