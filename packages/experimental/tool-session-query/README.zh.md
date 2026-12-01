@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-session-query
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/tool-session-query/README.md) | 中文
 
 ## 概述
 
