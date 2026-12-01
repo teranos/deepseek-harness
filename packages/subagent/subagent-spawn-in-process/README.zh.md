@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-subagent-spawn-in-process
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subagent/subagent-spawn-in-process/README.md) | 中文
 
 ## 概述
 
