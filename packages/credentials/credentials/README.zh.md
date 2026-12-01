@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-credentials
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/credentials/credentials/README.md) | 中文
 
 ## 概述
 
