@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-system-prompt
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/core/system-prompt/README.md) | 中文
 
 ## 概述
 
