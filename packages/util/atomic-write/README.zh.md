@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-atomic-write
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/atomic-write/README.md) | 中文
 
 ## 概述
 
