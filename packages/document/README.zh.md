@@ -5,7 +5,7 @@ kind: "package-group"
 
 # document/ — Office 转换
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/document/README.md) | 中文
 
 ## 摘要
 
