@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-computer-use
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/computer-use/computer-use/README.md) | 中文
 
 ## 概述
 
