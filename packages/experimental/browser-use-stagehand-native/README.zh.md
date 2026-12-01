@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-browser-use-stagehand-native
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/browser-use-stagehand-native/README.md) | 中文
 
 ## 概述
 
