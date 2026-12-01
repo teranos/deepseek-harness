@@ -75,8 +75,8 @@ These pages cover server configuration, execution, and the decisions behind reso
 
 - [MCP client](../mcp-client/README.md) — server transports, instructions, and connection lifecycle.
 - [Tools subsystem](../../../docs/subsystems/tools.md) — canonical values and model-visible results.
-- [Resource visibility reference](README.md) — shared profile mounting and visibility from configured servers.
-- [Resources and instructions reference](README.md) — scope, on-demand access, and excluded mechanisms.
+- [Resource visibility reference](teranos/deepseek-harness/packages/mcp/mcp-resources/README.md) — shared profile mounting and visibility from configured servers.
+- [Resources and instructions reference](teranos/deepseek-harness/packages/mcp/mcp-resources/README.md) — scope, on-demand access, and excluded mechanisms.
 
 -----
 
