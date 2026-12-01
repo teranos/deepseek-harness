@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-settings-agent-loop
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-settings-agent-loop/README.md) | 中文
 
 ## 概述
 
