@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-executor-ptc
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/core/tool-executor-ptc/README.md) | 中文
 
 ## 概述
 
