@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-session-title
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/session/session-title/README.md) | 中文
 
 ## 概述
 
