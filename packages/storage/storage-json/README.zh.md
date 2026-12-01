@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-storage-json
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/storage/storage-json/README.md) | 中文
 
 ## 概述
 
