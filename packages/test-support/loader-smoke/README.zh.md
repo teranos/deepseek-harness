@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-loader-smoke
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/test-support/loader-smoke/README.md) | 中文
 
 ## 概述
 
