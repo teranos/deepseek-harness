@@ -5,7 +5,7 @@ kind: "package-group"
 
 # spill/：文本 spill 能力家族
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/spill/README.md) | 中文
 
 ## 概述
 
