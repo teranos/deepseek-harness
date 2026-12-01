@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-cmdline
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/boot/cmdline/README.md) | 中文
 
 ## 概述
 
