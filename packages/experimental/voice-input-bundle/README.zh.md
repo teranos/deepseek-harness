@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-voice-input-bundle
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/voice-input-bundle/README.md) | 中文
 
 ## 概述
 
