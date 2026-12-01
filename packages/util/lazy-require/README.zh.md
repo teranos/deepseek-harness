@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-lazy-require
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/lazy-require/README.md) | 中文
 
 ## 概述
 
