@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-fs
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/fs/fs/README.md) | 中文
 
 ## 概述
 
