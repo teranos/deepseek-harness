@@ -24,7 +24,7 @@ permission/preset gains optional origin with default, selection, and inferred va
 <a id="evidence"></a>
 ## Release evidence
 
-This approximate backfill supports reading and format validation; it is not a contemporaneous compatibility acknowledgement. See the [archive reference](README.md) for extraction and coverage limits.
+This approximate backfill supports reading and format validation; it is not a contemporaneous compatibility acknowledgement. See the [archive reference](teranos/deepseek-harness/docs/persistence-changes/releases/README.md) for extraction and coverage limits.
 
 | Item | Recorded value |
 |---|---|
