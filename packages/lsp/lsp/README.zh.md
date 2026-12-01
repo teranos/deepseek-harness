@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-lsp
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/lsp/lsp/README.md) | 中文
 
 ## 概述
 
