@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-scope
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/core/scope/README.md) | 中文
 
 ## 概述
 
