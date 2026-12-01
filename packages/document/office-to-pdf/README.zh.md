@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-office-to-pdf
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/document/office-to-pdf/README.md) | 中文
 
 ## 概述
 
