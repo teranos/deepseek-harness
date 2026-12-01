@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-headless
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/bundle/headless/README.md) | 中文
 
 ## 概述
 
