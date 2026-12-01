@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-typert-generator
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/typert/generator/README.md) | 中文
 
 ## 概述
 
