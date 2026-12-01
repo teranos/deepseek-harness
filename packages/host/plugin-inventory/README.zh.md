@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-host-plugin-inventory
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/host/plugin-inventory/README.md) | 中文
 
 ## 概述
 
