@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-creation-recommendations
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/creation-recommendations/README.md) | 中文
 
 ## 概述
 
