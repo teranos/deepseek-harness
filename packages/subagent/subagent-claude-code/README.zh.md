@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-subagent-claude-code
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subagent/subagent-claude-code/README.md) | 中文
 
 ## 概述
 
