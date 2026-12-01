@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-subagent-fork-in-process
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subagent/subagent-fork-in-process/README.md) | 中文
 
 ## 概述
 
