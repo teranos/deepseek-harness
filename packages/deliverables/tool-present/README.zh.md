@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-present
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/deliverables/tool-present/README.md) | 中文
 
 ## 概述
 
