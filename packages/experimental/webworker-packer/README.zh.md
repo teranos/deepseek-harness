@@ -5,7 +5,7 @@ kind: "package-library"
 
 # `@deepseek-ai/dsh-experimental-webworker-packer`
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/webworker-packer/README.md) | 中文
 
 ## 概述
 

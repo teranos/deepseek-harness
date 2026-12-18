@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # dsh-cua 原生辅助程序
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/cua-macos/native/README.md) | 中文
 
 ## 摘要
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-schedule
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/schedule/tool-schedule/README.md) | 中文
 
 ## 概述
 

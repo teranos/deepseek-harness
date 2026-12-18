@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-computer-use-cua-driver-mcp
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/computer-use-cua-driver-mcp/README.md) | 中文
 
 ## 概述
 

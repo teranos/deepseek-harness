@@ -1,6 +1,6 @@
 # Session 语料基准
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/benchmarks/session-corpus/README.md) | 中文
 
 ## 概述
 

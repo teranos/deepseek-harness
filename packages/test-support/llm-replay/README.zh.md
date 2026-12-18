@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-llm-replay
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/test-support/llm-replay/README.md) | 中文
 
 ## 概述
 

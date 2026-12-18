@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-api-remote-access
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/api/remote-access/README.md) | 中文
 
 ## 概述
 

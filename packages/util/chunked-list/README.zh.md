@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-chunked-list
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/chunked-list/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-persona
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/preset/persona/README.md) | 中文
 
 ## 概述
 

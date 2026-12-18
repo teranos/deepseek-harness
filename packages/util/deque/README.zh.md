@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-deque
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/deque/README.md) | 中文
 
 ## 概述
 

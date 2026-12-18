@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-plugin-recommendations
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/plugin-recommendations/README.md) | 中文
 
 ## 概述
 

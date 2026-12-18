@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-compaction-basic
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/compaction/compaction-basic/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-tool-worktree
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/tool-worktree/README.md) | 中文
 
 ## 概述
 

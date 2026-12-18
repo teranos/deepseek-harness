@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-typert-protocol
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/typert/protocol/README.md) | 中文
 
 ## 概述
 

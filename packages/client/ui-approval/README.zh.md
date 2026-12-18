@@ -4,7 +4,7 @@ kind: "package-reference"
 ---
 # @deepseek-ai/dsh-client-ui-approval
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-approval/README.md) | 中文
 
 ## 概述
 

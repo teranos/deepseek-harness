@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/preset
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/preset/README.md) | 中文
 
 ## 概述
 

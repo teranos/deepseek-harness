@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-host-directory-picker
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/host/directory-picker/README.md) | 中文
 
 ## 概述
 

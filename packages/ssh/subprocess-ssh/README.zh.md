@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-subprocess-ssh
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/ssh/subprocess-ssh/README.md) | 中文
 
 ## 概述
 

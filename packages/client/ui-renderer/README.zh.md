@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-renderer
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-renderer/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-shell-env
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/shell/shell-env/README.md) | 中文
 
 ## 概述
 

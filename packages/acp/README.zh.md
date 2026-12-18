@@ -5,7 +5,7 @@ kind: "package-group"
 
 # acp/：Agent Client Protocol 自动化
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/acp/README.md) | 中文
 
 ## 概述
 

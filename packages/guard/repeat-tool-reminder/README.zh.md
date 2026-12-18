@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-repeat-tool-reminder
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/guard/repeat-tool-reminder/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-str-replace-editor
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/fs/tool-str-replace-editor/README.md) | 中文
 
 ## 概述
 

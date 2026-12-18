@@ -5,7 +5,7 @@ kind: "package-group"
 
 # subprocess/：子进程能力家族
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subprocess/README.md) | 中文
 
 ## 概述
 

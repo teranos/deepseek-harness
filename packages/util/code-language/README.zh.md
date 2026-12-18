@@ -5,7 +5,7 @@ kind: "package-library"
 
 # dsh-util-code-language
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/code-language/README.md) | 中文
 
 ## 概述
 

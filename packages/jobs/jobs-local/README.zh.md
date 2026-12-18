@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-jobs-local
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/jobs/jobs-local/README.md) | 中文
 
 ## 概述
 

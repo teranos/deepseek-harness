@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-ask-user
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/interaction/tool-ask-user/README.md) | 中文
 
 ## 概述
 

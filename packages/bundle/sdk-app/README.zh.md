@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # `@deepseek-ai/dsh-sdk-app`
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/bundle/sdk-app/README.md) | 中文
 
 ## 概述
 

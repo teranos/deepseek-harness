@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-session-persistence-jsonl
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/session/session-persistence-jsonl/README.md) | 中文
 
 ## 概述
 

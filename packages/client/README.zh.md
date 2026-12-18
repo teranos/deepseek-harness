@@ -5,7 +5,7 @@ kind: "package-group"
 
 # client/ — Web GUI 浏览器侧
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/README.md) | 中文
 
 ## 概述
 

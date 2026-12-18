@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-auto-review
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/auto-review/README.md) | 中文
 
 ## 概述
 

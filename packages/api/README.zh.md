@@ -5,7 +5,7 @@ kind: "package-group"
 
 # api/ — Remote API 层
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/api/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/storage
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/storage/README.md) | 中文
 
 ## 概述
 

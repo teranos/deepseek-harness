@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-terminal-bundle
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/terminal-bundle/README.md) | 中文
 
 ## 概述
 

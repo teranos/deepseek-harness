@@ -5,7 +5,7 @@ kind: "package-group"
 
 # context/ — 请求上下文插件
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/context/README.md) | 中文
 
 ## 概述
 

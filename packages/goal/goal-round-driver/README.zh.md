@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-goal-round-driver
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/goal/goal-round-driver/README.md) | 中文
 
 ## 概述
 

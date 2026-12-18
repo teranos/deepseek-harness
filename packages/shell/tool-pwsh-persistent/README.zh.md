@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-pwsh-persistent
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/shell/tool-pwsh-persistent/README.md) | 中文
 
 ## 概述
 

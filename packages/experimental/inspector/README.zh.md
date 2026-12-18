@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-inspector
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/inspector/README.md) | 中文
 
 ## 概述
 

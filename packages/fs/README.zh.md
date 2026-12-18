@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/fs
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/fs/README.md) | 中文
 
 ## 概述
 

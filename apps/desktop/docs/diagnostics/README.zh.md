@@ -4,7 +4,7 @@ description: "排查 Desktop 故障或收集报告时阅读，了解恢复操作
 
 # Desktop 故障恢复与诊断
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/apps/desktop/docs/diagnostics/README.md) | 中文
 
 ## 概述
 

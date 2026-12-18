@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-api-speech-to-text
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/api-speech-to-text/README.md) | 中文
 
 ## 概述
 

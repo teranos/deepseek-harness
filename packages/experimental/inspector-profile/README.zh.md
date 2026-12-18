@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-inspector-profile
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/inspector-profile/README.md) | 中文
 
 ## 概述
 

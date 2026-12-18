@@ -1,6 +1,6 @@
 # 长会话浏览器基准
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/benchmarks/long-session-browser/README.md) | 中文
 
 [long-session.bench.ts](long-session.bench.ts) 中必需的 Chromium 工作流测量打开包含 240 个轮次的合成会话、加载所有较早页面、访问 Trajectory，以及在有节奏的流式回复期间输入下一条草稿。随产品维护的 Web scaffold 拥有隔离的主目录、持久化、回放适配器和回环监听器；Chromium 加载构建后的 Web 产物，而非替代开发服务器。
 

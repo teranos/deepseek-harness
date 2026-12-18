@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-liveshare
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/liveshare/README.md) | 中文
 
 ## 概述
 

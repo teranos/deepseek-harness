@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-plan
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-plan/README.md) | 中文
 
 ## 概述
 

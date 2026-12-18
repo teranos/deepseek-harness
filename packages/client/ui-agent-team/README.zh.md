@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-agent-team
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-agent-team/README.md) | 中文
 
 ## 概述
 

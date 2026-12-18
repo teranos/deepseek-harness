@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-workspace-changes
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/deliverables/workspace-changes/README.md) | 中文
 
 ## 概述
 

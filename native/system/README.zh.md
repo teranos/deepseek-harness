@@ -4,7 +4,7 @@ kind: "package-library"
 ---
 # @deepseek-ai/node-addon-system
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/native/system/README.md) | 中文
 
 ## Summary
 

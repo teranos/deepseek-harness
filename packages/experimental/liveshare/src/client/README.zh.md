@@ -1,6 +1,6 @@
 # Liveshare viewer 访问
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/liveshare/src/client/README.md) | 中文
 
 viewer 页面只提供调用方 Peer 访问快照（`remoteAccess/follow`）包含的写操作；该快照由 owner 的 Gateway 经 Liveshare share-viewer policy 回答。各界面读取各自的访问钩子。Session 的快照不含 `session/prompt` 与 `session/cancel` 时，composer 隐藏发送与停止。轮次末尾的分支操作与 共享 Session 菜单的分支操作只在快照含 `session/fork` 时出现。会话与工作区管理条目对快照不含的端点自行隐藏。附件接收跟随 `fileUploads/upload`；分享向读者提供的每条会话都会授予它，档位与分叉开关都不决定它。Host 仍对每次调用强制鉴权。
 

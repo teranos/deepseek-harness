@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-tool-skill
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/skill/tool-skill/README.md) | 中文
 
 ## 概述
 

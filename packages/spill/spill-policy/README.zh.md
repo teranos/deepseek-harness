@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-spill-policy
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/spill/spill-policy/README.md) | 中文
 
 ## 概述
 

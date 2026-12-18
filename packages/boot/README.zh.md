@@ -5,7 +5,7 @@ kind: "package-group"
 
 # boot/：共享的 app bin 启动粘合层
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/boot/README.md) | 中文
 
 ## 概述
 

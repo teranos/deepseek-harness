@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # `@deepseek-ai/dsh-acp-app`
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/bundle/acp-app/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-library"
 
 # dsh-util-crypto
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/crypto/README.md) | 中文
 
 ## 概述
 

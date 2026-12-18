@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-personalized-recommendations
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/personalized-recommendations/README.md) | 中文
 
 ## 概述
 

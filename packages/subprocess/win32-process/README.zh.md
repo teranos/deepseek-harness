@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-win32-process
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/subprocess/win32-process/README.md) | 中文
 
 ## 概述
 

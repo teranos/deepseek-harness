@@ -5,7 +5,7 @@ kind: "package-group"
 
 # jobs/：后台任务能力家族
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/jobs/README.md) | 中文
 
 ## 概述
 

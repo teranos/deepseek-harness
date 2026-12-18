@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/workflow
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/workflow/README.md) | 中文
 
 ## 概述
 

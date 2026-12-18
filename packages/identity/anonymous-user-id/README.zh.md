@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-anonymous-user-id
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/identity/anonymous-user-id/README.md) | 中文
 
 ## 概述
 

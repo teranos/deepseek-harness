@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-workflow-ptc
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/workflow/workflow-ptc/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-llm-deepseek-api-key
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/llm/llm-deepseek-api-key/README.md) | 中文
 
 ## 概述
 

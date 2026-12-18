@@ -5,7 +5,7 @@ kind: "package-bundle"
 
 # @deepseek-ai/dsh-experimental-plugin-market-bundle
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/plugin-market-bundle/README.md) | 中文
 
 ## 概述
 

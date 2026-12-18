@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-plan-mode
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/plan/plan-mode/README.md) | 中文
 
 ## 概述
 

@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-command-goal
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/goal/command-goal/README.md) | 中文
 
 ## 概述
 

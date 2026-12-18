@@ -5,7 +5,7 @@ kind: "package-group"
 
 # host/ — Web GUI 宿主侧
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/host/README.md) | 中文
 
 ## 概述
 

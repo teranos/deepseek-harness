@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-client-test-runtime
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/test-support/client-runtime/README.md) | 中文
 
 直接挂载组件的夹具使用 `contextMenuHook(open)` 提供全局菜单 hook，并复用生产手势处理。未提供行为的触发会抛错；Slot 组合测试挂载菜单插件本身。
 

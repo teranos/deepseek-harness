@@ -5,7 +5,7 @@ kind: "package-group"
 
 # sdk/：从另一进程驱动 Harness 运行时
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/sdk/README.md) | 中文
 
 ## 概述
 

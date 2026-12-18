@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/browser-use
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/browser-use/README.md) | 中文
 
 ## 概述
 

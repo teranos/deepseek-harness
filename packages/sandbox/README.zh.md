@@ -5,7 +5,7 @@ kind: "package-group"
 
 # packages/sandbox
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/sandbox/README.md) | 中文
 
 ## 概述
 

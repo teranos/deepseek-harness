@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-host-open-in-app
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/host/open-in-app/README.md) | 中文
 
 ## 概述
 

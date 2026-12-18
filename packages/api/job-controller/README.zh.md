@@ -4,7 +4,7 @@ kind: "package-reference"
 ---
 # Job Controller
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/api/job-controller/README.md) | 中文
 
 ## 概述
 

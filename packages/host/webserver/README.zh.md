@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-host-webserver
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/host/webserver/README.md) | 中文
 
 ## 概述
 

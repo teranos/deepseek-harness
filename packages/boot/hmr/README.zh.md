@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-hmr
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/boot/hmr/README.md) | 中文
 
 ## 概述
 

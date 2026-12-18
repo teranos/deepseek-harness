@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-sdk-jsonrpc-server
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/sdk/server/README.md) | 中文
 
 ## 概述
 

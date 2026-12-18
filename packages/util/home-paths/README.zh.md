@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-home-paths
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/util/home-paths/README.md) | 中文
 
 ## 概述
 

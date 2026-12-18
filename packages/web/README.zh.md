@@ -5,7 +5,7 @@ kind: "package-group"
 
 # web/：web 访问能力家族
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/web/README.md) | 中文
 
 ## 概述
 

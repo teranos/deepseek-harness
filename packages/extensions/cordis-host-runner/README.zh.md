@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-cordis-host-runner
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/extensions/cordis-host-runner/README.md) | 中文
 
 ## 概述
 

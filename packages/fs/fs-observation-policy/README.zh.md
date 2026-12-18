@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-fs-observation-policy
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/fs/fs-observation-policy/README.md) | 中文
 
 ## 概述
 

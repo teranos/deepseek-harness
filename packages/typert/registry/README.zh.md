@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-typert-registry
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/typert/registry/README.md) | 中文
 
 ## 概述
 

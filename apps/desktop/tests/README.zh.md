@@ -1,6 +1,6 @@
 # Desktop 本地验证
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/apps/desktop/tests/README.md) | 中文
 
 ## 概述
 

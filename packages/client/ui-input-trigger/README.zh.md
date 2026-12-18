@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-client-ui-input-trigger
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/client/ui-input-trigger/README.md) | 中文
 
 ## 概述
 

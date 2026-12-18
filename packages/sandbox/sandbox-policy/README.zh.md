@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-sandbox-policy
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/sandbox/sandbox-policy/README.md) | 中文
 
 ## 概述
 

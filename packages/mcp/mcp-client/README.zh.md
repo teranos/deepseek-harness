@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-mcp-client
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/mcp/mcp-client/README.md) | 中文
 
 ## 概述
 

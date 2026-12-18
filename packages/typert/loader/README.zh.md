@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-typert-loader
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/typert/loader/README.md) | 中文
 
 ## 概述
 

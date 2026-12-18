@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-file-reference-local
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/context/file-reference-local/README.md) | 中文
 
 ## 概述
 

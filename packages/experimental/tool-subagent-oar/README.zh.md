@@ -5,7 +5,7 @@ kind: "package-reference"
 
 # @deepseek-ai/dsh-experimental-tool-subagent-oar
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/experimental/tool-subagent-oar/README.md) | 中文
 
 ## 概述
 

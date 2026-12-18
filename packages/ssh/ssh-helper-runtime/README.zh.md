@@ -5,7 +5,7 @@ kind: "package-library"
 
 # @deepseek-ai/dsh-ssh-helper-runtime
 
-[English](README.md) | 中文
+[English](teranos/deepseek-harness/packages/ssh/ssh-helper-runtime/README.md) | 中文
 
 ## 概述
 
